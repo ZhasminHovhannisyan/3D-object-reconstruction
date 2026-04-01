@@ -1,0 +1,25 @@
+name: scale2cad
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pythonocc-core=7.7.2
+  - pip
+  - pip:
+    - torch==2.1.2 --index-url https://download.pytorch.org/whl/cu121
+    - torchvision==0.16.2 --index-url https://download.pytorch.org/whl/cu121
+    - trimesh[all]==4.3.2
+    - open3d==0.18.0
+    - opencv-python==4.9.0.80
+    - Pillow==10.2.0
+    - numpy==1.26.4
+    - scipy==1.12.0
+    - reportlab==4.1.0
+    - matplotlib==3.8.3
+    - psutil==5.9.8
+    - tqdm==4.66.2
+    - huggingface_hub==0.21.4
+    # - segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
+    # - git+https://github.com/VAST-AI-Research/TripoSR.git
+    # - git+https://github.com/naver/mast3r.git

@@ -1,0 +1,21 @@
+newmtl conf_high
+Kd 0.1800 0.6500 0.3400
+Ka 0 0 0
+Ks 0 0 0
+Ns 10
+d 1
+
+newmtl conf_mid
+Kd 0.9000 0.6500 0.1000
+Ka 0 0 0
+Ks 0 0 0
+Ns 10
+d 1
+
+newmtl conf_low
+Kd 0.8500 0.1500 0.1500
+Ka 0 0 0
+Ks 0 0 0
+Ns 10
+d 1
+
